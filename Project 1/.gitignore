@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.py[cod]
+*.pyc
+# ml/artifacts/ — included for HF Spaces deployment
+node_modules/
+.next/
+*.log
+.DS_Store
+Thumbs.db
+.venv/

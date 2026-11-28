@@ -1,0 +1,11 @@
+data/
+tests/
+docs/
+scripts/
+src/data/
+src/models/
+artifacts/decision_tree.joblib
+artifacts/random_forest.joblib
+CineVault-Frontend/
+.pytest_cache/
+__pycache__/

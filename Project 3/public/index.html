@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CineVault — Audience Rating Intelligence</title>
+<link rel="stylesheet" href="style.css" />
+<script src="vendor/chart.umd.min.js"></script>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to content</a>
+
+<div class="app-shell">
+  <aside class="sidebar" aria-label="Section navigation">
+    <div class="brand">
+      <div class="mark">Cine<span>Vault</span></div>
+      <div class="sub">Audience Rating Intelligence</div>
+    </div>
+    <nav class="nav" id="nav">
+      <button class="nav-item active" data-view="overview"><span class="idx">01</span>Overview</button>
+      <button class="nav-item" data-view="predict"><span class="idx">02</span>Rating Prediction</button>
+      <button class="nav-item" data-view="insights"><span class="idx">03</span>Dataset Insights</button>
+      <button class="nav-item" data-view="lab"><span class="idx">04</span>Model Lab</button>
+      <button class="nav-item" data-view="evaluation"><span class="idx">05</span>Evaluation</button>
+      <button class="nav-item" data-view="methodology"><span class="idx">06</span>Methodology</button>
+    </nav>
+    <div class="sidebar-footer">
+      <span class="status-dot" id="apiStatusDot"></span>
+      <span id="apiStatusText">Checking API…</span>
+    </div>
+  </aside>
+
+  <main id="main-content">
+
+    <!-- ============ OVERVIEW ============ -->
+    <section class="view active" id="view-overview">
+      <div class="eyebrow">System Overview</div>
+      <h1 class="headline">Every title carries a certificate.<br/>This is how it's read.</h1>
+      <p class="lede">CineVault predicts the audience-rating category of a Netflix-style title — G through TV-MA —
+        from its own metadata: type, country, runtime, genre mix, and catalog history. Trained and evaluated on the
+        uploaded dataset, no fabricated numbers.</p>
+
+      <div class="grid grid-4" id="overviewMetrics">
+        <div class="card metric-card"><div class="metric-label">Titles Analyzed</div><div class="metric-value">—</div></div>
+        <div class="card metric-card"><div class="metric-label">Rating Classes</div><div class="metric-value">—</div></div>
+        <div class="card metric-card"><div class="metric-label">Selected Model</div><div class="metric-value">—</div></div>
+        <div class="card metric-card"><div class="metric-label">Macro F1</div><div class="metric-value">—</div></div>
+      </div>
+
+      <section class="block" style="margin-top:44px">
+        <h2 class="section-title">Why macro F1, not accuracy</h2>
+        <p class="section-sub" style="max-width:680px">The dataset is heavily imbalanced — the largest class alone
+          covers over a third of all titles, and several classes make up less than 1%. A model can look strong on
+          raw accuracy while ignoring the small classes entirely. CineVault selects and reports on macro F1, which
+          weighs every rating class equally, alongside full per-class detail in Evaluation.</p>
+      </section>
+
+      <section class="block">
+        <h2 class="section-title">Where to go</h2>
+        <div class="grid grid-3">
+          <div class="card">
+            <div style="font-weight:600;margin-bottom:6px">Rating Prediction</div>
+            <div style="color:var(--text-muted);font-size:13px">Enter a title's metadata and get a live prediction with confidence.</div>
+          </div>
+          <div class="card">
+            <div style="font-weight:600;margin-bottom:6px">Model Lab</div>
+            <div style="color:var(--text-muted);font-size:13px">Compare Decision Tree and Random Forest, baseline vs. tuned.</div>
+          </div>
+          <div class="card">
+            <div style="font-weight:600;margin-bottom:6px">Evaluation</div>
+            <div style="color:var(--text-muted);font-size:13px">Confusion matrix and per-class precision/recall/F1 for the selected model.</div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ============ PREDICTION ============ -->
+    <section class="view" id="view-predict">
+      <div class="eyebrow">Primary Interaction</div>
+      <h1 class="headline">Rating Prediction</h1>
+      <p class="lede">These fields feed the exact preprocessing pipeline used during training. Nothing here is simulated — the request goes to the live model.</p>
+
+      <div class="predict-layout">
+        <form class="card" id="predictForm" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-type">Content type</label>
+              <select id="f-type" required>
+                <option value="Movie">Movie</option>
+                <option value="TV Show">TV Show</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-year">Release year</label>
+              <input id="f-year" type="number" min="1900" max="2035" value="2021" required />
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="f-country">Country</label>
+              <input id="f-country" list="countryList" placeholder="United States" value="United States" required />
+              <datalist id="countryList"></datalist>
+            </div>
+            <div class="field">
+              <label for="f-duration">Duration <span id="durationUnitLabel">(minutes)</span></label>
+              <input id="f-duration" type="number" min="1" value="95" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="f-genres">Genres <span style="color:var(--text-faint)">(comma-separated)</span></label>
+            <input id="f-genres" placeholder="Dramas, Thrillers" value="Dramas, Thrillers" required />
+            <div class="hint" id="genreHint">Suggestions load from the model's known genre vocabulary.</div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="f-added">Date added to catalog</label>
+              <input id="f-added" type="date" required />
+            </div>
+            <div class="field">
+              <label for="f-director">Director <span style="color:var(--text-faint)">(optional)</span></label>
+              <input id="f-director" placeholder="Unknown" />
+            </div>
+          </div>
+
+          <button class="btn-primary" type="submit" id="predictBtn">Predict Rating</button>
+          <div id="predictError"></div>
+        </form>
+
+        <div class="cert-wrap">
+          <div class="cert-card" id="certCard">
+            <div class="cert-top"><span>CineVault</span><span id="certModelName">—</span></div>
+            <div class="cert-empty" id="certEmpty">
+              <div class="glyph">◆</div>
+              Fill in the form and predict to see the certificate.
+            </div>
+            <div class="cert-result" id="certResult" style="display:none">
+              <div class="cert-label">Predicted Audience Rating</div>
+              <div class="cert-rating" id="certRating">—</div>
+              <div class="cert-confidence">Confidence <b id="certConfidence">—</b></div>
+              <div class="proba-list" id="probaList"></div>
+            </div>
+            <div class="cert-bottom">CLASSIFICATION GENERATED BY TRAINED MODEL · NOT AN OFFICIAL RATING</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INSIGHTS ============ -->
+    <section class="view" id="view-insights">
+      <div class="eyebrow">Dataset Insights</div>
+      <h1 class="headline">Dataset Insights</h1>
+      <p class="lede">Real distribution of the cleaned, uploaded dataset — nothing here is a placeholder chart.</p>
+
+      <section class="block">
+        <h2 class="section-title">Rating class distribution</h2>
+        <p class="section-sub">Class imbalance is the central challenge of this problem.</p>
+        <div class="card"><div class="chart-wrap"><canvas id="chartRatingDist"></canvas></div></div>
+      </section>
+
+      <section class="block">
+        <h2 class="section-title">Dataset summary</h2>
+        <div class="grid grid-3" id="datasetSummary"></div>
+      </section>
+    </section>
+
+    <!-- ============ MODEL LAB ============ -->
+    <section class="view" id="view-lab">
+      <div class="eyebrow">Model Lab</div>
+      <h1 class="headline">Model Lab</h1>
+      <p class="lede">Decision Tree and Random Forest, each as a baseline and after hyperparameter tuning. All four are trained and evaluated on the same split.</p>
+
+      <div class="card" style="overflow-x:auto">
+        <table class="data-table" id="modelTable">
+          <thead><tr>
+            <th>Model</th><th>Accuracy</th><th>Precision</th><th>Recall</th><th>F1 (weighted)</th><th>Macro F1</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <section class="block" style="margin-top:32px">
+        <h2 class="section-title">Comparison chart</h2>
+        <div class="card"><div class="chart-wrap"><canvas id="chartModelCompare"></canvas></div></div>
+      </section>
+
+      <section class="block">
+        <h2 class="section-title">Best hyperparameters found</h2>
+        <div class="grid grid-2" id="bestParams"></div>
+      </section>
+    </section>
+
+    <!-- ============ EVALUATION ============ -->
+    <section class="view" id="view-evaluation">
+      <div class="eyebrow">Evaluation</div>
+      <h1 class="headline">Evaluation</h1>
+      <p class="lede" id="evalSubhead">Confusion matrix and per-class metrics for the selected model, computed on the held-out test set.</p>
+
+      <section class="block">
+        <h2 class="section-title">Confusion matrix</h2>
+        <p class="section-sub">Rows = actual rating, columns = predicted rating. Darker cells = more titles.</p>
+        <div class="card" style="overflow-x:auto"><div id="confusionMatrix"></div></div>
+      </section>
+
+      <section class="block">
+        <h2 class="section-title">Per-class performance</h2>
+        <div class="card" style="overflow-x:auto">
+          <table class="data-table" id="perClassTable">
+            <thead><tr><th>Rating</th><th>Precision</th><th>Recall</th><th>F1</th><th>Support</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+
+    <!-- ============ METHODOLOGY ============ -->
+    <section class="view" id="view-methodology">
+      <div class="eyebrow">Methodology</div>
+      <h1 class="headline">Methodology</h1>
+      <p class="lede">The exact pipeline that produced every number in this application.</p>
+
+      <div class="card flow">
+        <div class="flow-step"><span class="flow-num">01</span><span class="flow-title">Dataset</span><span class="flow-desc">8,790-row Netflix titles export: type, director, country, date_added, release_year, rating, duration, listed_in.</span></div>
+        <div class="flow-step"><span class="flow-num">02</span><span class="flow-title">Data cleaning</span><span class="flow-desc">"Not Given" placeholders → explicit "Unknown" category. 6 rows dropped (NC-17, UR — under 5 samples each). TV-Y7-FV merged into TV-Y7.</span></div>
+        <div class="flow-step"><span class="flow-num">03</span><span class="flow-title">Train / test split</span><span class="flow-desc">80 / 20 stratified split, fixed random seed, BEFORE any preprocessing is fit.</span></div>
+        <div class="flow-step"><span class="flow-num">04</span><span class="flow-title">Feature engineering</span><span class="flow-desc">Genre + country vocabularies learned from the training split only. Duration parsed, catalog age derived, director/country presence flags.</span></div>
+        <div class="flow-step"><span class="flow-num">05</span><span class="flow-title">Preprocessing</span><span class="flow-desc">ColumnTransformer: median-imputed numerics, one-hot categoricals, constant-imputed genre flags — fit on train only, saved inside the pipeline.</span></div>
+        <div class="flow-step"><span class="flow-num">06</span><span class="flow-title">Model training</span><span class="flow-desc">Decision Tree and Random Forest, both class-weight balanced for the imbalance.</span></div>
+        <div class="flow-step"><span class="flow-num">07</span><span class="flow-title">Hyperparameter tuning</span><span class="flow-desc">GridSearchCV (Decision Tree) and RandomizedSearchCV, 25 iterations (Random Forest), stratified k-fold, scored on macro F1.</span></div>
+        <div class="flow-step"><span class="flow-num">08</span><span class="flow-title">Evaluation</span><span class="flow-desc">Untouched test set: accuracy, precision, recall, F1, macro F1, confusion matrix, per-class report.</span></div>
+        <div class="flow-step"><span class="flow-num">09</span><span class="flow-title">Model selection</span><span class="flow-desc">Highest macro F1 wins — not highest raw accuracy, given the class imbalance.</span></div>
+        <div class="flow-step"><span class="flow-num">10</span><span class="flow-title">Prediction</span><span class="flow-desc">The saved pipeline is loaded once by the API and reused for every request — never retrained.</span></div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

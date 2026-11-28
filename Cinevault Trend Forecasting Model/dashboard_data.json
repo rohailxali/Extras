@@ -1,0 +1,1468 @@
+{
+  "historical": {
+    "total": [
+      {
+        "date": "2016-01-01",
+        "value": 43
+      },
+      {
+        "date": "2016-02-01",
+        "value": 15
+      },
+      {
+        "date": "2016-03-01",
+        "value": 17
+      },
+      {
+        "date": "2016-04-01",
+        "value": 22
+      },
+      {
+        "date": "2016-05-01",
+        "value": 13
+      },
+      {
+        "date": "2016-06-01",
+        "value": 18
+      },
+      {
+        "date": "2016-07-01",
+        "value": 28
+      },
+      {
+        "date": "2016-08-01",
+        "value": 33
+      },
+      {
+        "date": "2016-09-01",
+        "value": 47
+      },
+      {
+        "date": "2016-10-01",
+        "value": 51
+      },
+      {
+        "date": "2016-11-01",
+        "value": 44
+      },
+      {
+        "date": "2016-12-01",
+        "value": 95
+      },
+      {
+        "date": "2017-01-01",
+        "value": 71
+      },
+      {
+        "date": "2017-02-01",
+        "value": 82
+      },
+      {
+        "date": "2017-03-01",
+        "value": 124
+      },
+      {
+        "date": "2017-04-01",
+        "value": 92
+      },
+      {
+        "date": "2017-05-01",
+        "value": 86
+      },
+      {
+        "date": "2017-06-01",
+        "value": 94
+      },
+      {
+        "date": "2017-07-01",
+        "value": 79
+      },
+      {
+        "date": "2017-08-01",
+        "value": 115
+      },
+      {
+        "date": "2017-09-01",
+        "value": 113
+      },
+      {
+        "date": "2017-10-01",
+        "value": 126
+      },
+      {
+        "date": "2017-11-01",
+        "value": 85
+      },
+      {
+        "date": "2017-12-01",
+        "value": 118
+      },
+      {
+        "date": "2018-01-01",
+        "value": 129
+      },
+      {
+        "date": "2018-02-01",
+        "value": 86
+      },
+      {
+        "date": "2018-03-01",
+        "value": 173
+      },
+      {
+        "date": "2018-04-01",
+        "value": 115
+      },
+      {
+        "date": "2018-05-01",
+        "value": 97
+      },
+      {
+        "date": "2018-06-01",
+        "value": 78
+      },
+      {
+        "date": "2018-07-01",
+        "value": 152
+      },
+      {
+        "date": "2018-08-01",
+        "value": 164
+      },
+      {
+        "date": "2018-09-01",
+        "value": 124
+      },
+      {
+        "date": "2018-10-01",
+        "value": 191
+      },
+      {
+        "date": "2018-11-01",
+        "value": 154
+      },
+      {
+        "date": "2018-12-01",
+        "value": 185
+      },
+      {
+        "date": "2019-01-01",
+        "value": 153
+      },
+      {
+        "date": "2019-02-01",
+        "value": 148
+      },
+      {
+        "date": "2019-03-01",
+        "value": 172
+      },
+      {
+        "date": "2019-04-01",
+        "value": 162
+      },
+      {
+        "date": "2019-05-01",
+        "value": 139
+      },
+      {
+        "date": "2019-06-01",
+        "value": 168
+      },
+      {
+        "date": "2019-07-01",
+        "value": 157
+      },
+      {
+        "date": "2019-08-01",
+        "value": 131
+      },
+      {
+        "date": "2019-09-01",
+        "value": 123
+      },
+      {
+        "date": "2019-10-01",
+        "value": 193
+      },
+      {
+        "date": "2019-11-01",
+        "value": 255
+      },
+      {
+        "date": "2019-12-01",
+        "value": 215
+      },
+      {
+        "date": "2020-01-01",
+        "value": 205
+      },
+      {
+        "date": "2020-02-01",
+        "value": 114
+      },
+      {
+        "date": "2020-03-01",
+        "value": 137
+      },
+      {
+        "date": "2020-04-01",
+        "value": 177
+      },
+      {
+        "date": "2020-05-01",
+        "value": 157
+      },
+      {
+        "date": "2020-06-01",
+        "value": 156
+      },
+      {
+        "date": "2020-07-01",
+        "value": 146
+      },
+      {
+        "date": "2020-08-01",
+        "value": 129
+      },
+      {
+        "date": "2020-09-01",
+        "value": 168
+      },
+      {
+        "date": "2020-10-01",
+        "value": 167
+      },
+      {
+        "date": "2020-11-01",
+        "value": 154
+      },
+      {
+        "date": "2020-12-01",
+        "value": 169
+      },
+      {
+        "date": "2021-01-01",
+        "value": 132
+      },
+      {
+        "date": "2021-02-01",
+        "value": 109
+      },
+      {
+        "date": "2021-03-01",
+        "value": 112
+      },
+      {
+        "date": "2021-04-01",
+        "value": 188
+      },
+      {
+        "date": "2021-05-01",
+        "value": 132
+      },
+      {
+        "date": "2021-06-01",
+        "value": 207
+      },
+      {
+        "date": "2021-07-01",
+        "value": 257
+      },
+      {
+        "date": "2021-08-01",
+        "value": 178
+      }
+    ],
+    "movie": [
+      {
+        "date": "2016-01-01",
+        "value": 15
+      },
+      {
+        "date": "2016-02-01",
+        "value": 9
+      },
+      {
+        "date": "2016-03-01",
+        "value": 14
+      },
+      {
+        "date": "2016-04-01",
+        "value": 14
+      },
+      {
+        "date": "2016-05-01",
+        "value": 9
+      },
+      {
+        "date": "2016-06-01",
+        "value": 11
+      },
+      {
+        "date": "2016-07-01",
+        "value": 19
+      },
+      {
+        "date": "2016-08-01",
+        "value": 22
+      },
+      {
+        "date": "2016-09-01",
+        "value": 28
+      },
+      {
+        "date": "2016-10-01",
+        "value": 32
+      },
+      {
+        "date": "2016-11-01",
+        "value": 26
+      },
+      {
+        "date": "2016-12-01",
+        "value": 52
+      },
+      {
+        "date": "2017-01-01",
+        "value": 57
+      },
+      {
+        "date": "2017-02-01",
+        "value": 65
+      },
+      {
+        "date": "2017-03-01",
+        "value": 86
+      },
+      {
+        "date": "2017-04-01",
+        "value": 65
+      },
+      {
+        "date": "2017-05-01",
+        "value": 63
+      },
+      {
+        "date": "2017-06-01",
+        "value": 65
+      },
+      {
+        "date": "2017-07-01",
+        "value": 45
+      },
+      {
+        "date": "2017-08-01",
+        "value": 77
+      },
+      {
+        "date": "2017-09-01",
+        "value": 81
+      },
+      {
+        "date": "2017-10-01",
+        "value": 97
+      },
+      {
+        "date": "2017-11-01",
+        "value": 55
+      },
+      {
+        "date": "2017-12-01",
+        "value": 80
+      },
+      {
+        "date": "2018-01-01",
+        "value": 105
+      },
+      {
+        "date": "2018-02-01",
+        "value": 63
+      },
+      {
+        "date": "2018-03-01",
+        "value": 138
+      },
+      {
+        "date": "2018-04-01",
+        "value": 87
+      },
+      {
+        "date": "2018-05-01",
+        "value": 70
+      },
+      {
+        "date": "2018-06-01",
+        "value": 50
+      },
+      {
+        "date": "2018-07-01",
+        "value": 125
+      },
+      {
+        "date": "2018-08-01",
+        "value": 130
+      },
+      {
+        "date": "2018-09-01",
+        "value": 81
+      },
+      {
+        "date": "2018-10-01",
+        "value": 146
+      },
+      {
+        "date": "2018-11-01",
+        "value": 118
+      },
+      {
+        "date": "2018-12-01",
+        "value": 124
+      },
+      {
+        "date": "2019-01-01",
+        "value": 116
+      },
+      {
+        "date": "2019-02-01",
+        "value": 103
+      },
+      {
+        "date": "2019-03-01",
+        "value": 119
+      },
+      {
+        "date": "2019-04-01",
+        "value": 119
+      },
+      {
+        "date": "2019-05-01",
+        "value": 91
+      },
+      {
+        "date": "2019-06-01",
+        "value": 122
+      },
+      {
+        "date": "2019-07-01",
+        "value": 98
+      },
+      {
+        "date": "2019-08-01",
+        "value": 87
+      },
+      {
+        "date": "2019-09-01",
+        "value": 86
+      },
+      {
+        "date": "2019-10-01",
+        "value": 128
+      },
+      {
+        "date": "2019-11-01",
+        "value": 187
+      },
+      {
+        "date": "2019-12-01",
+        "value": 168
+      },
+      {
+        "date": "2020-01-01",
+        "value": 152
+      },
+      {
+        "date": "2020-02-01",
+        "value": 72
+      },
+      {
+        "date": "2020-03-01",
+        "value": 93
+      },
+      {
+        "date": "2020-04-01",
+        "value": 127
+      },
+      {
+        "date": "2020-05-01",
+        "value": 105
+      },
+      {
+        "date": "2020-06-01",
+        "value": 115
+      },
+      {
+        "date": "2020-07-01",
+        "value": 103
+      },
+      {
+        "date": "2020-08-01",
+        "value": 82
+      },
+      {
+        "date": "2020-09-01",
+        "value": 115
+      },
+      {
+        "date": "2020-10-01",
+        "value": 116
+      },
+      {
+        "date": "2020-11-01",
+        "value": 103
+      },
+      {
+        "date": "2020-12-01",
+        "value": 101
+      },
+      {
+        "date": "2021-01-01",
+        "value": 96
+      },
+      {
+        "date": "2021-02-01",
+        "value": 65
+      },
+      {
+        "date": "2021-03-01",
+        "value": 75
+      },
+      {
+        "date": "2021-04-01",
+        "value": 135
+      },
+      {
+        "date": "2021-05-01",
+        "value": 94
+      },
+      {
+        "date": "2021-06-01",
+        "value": 124
+      },
+      {
+        "date": "2021-07-01",
+        "value": 169
+      },
+      {
+        "date": "2021-08-01",
+        "value": 117
+      }
+    ],
+    "tv": [
+      {
+        "date": "2016-01-01",
+        "value": 28
+      },
+      {
+        "date": "2016-02-01",
+        "value": 6
+      },
+      {
+        "date": "2016-03-01",
+        "value": 3
+      },
+      {
+        "date": "2016-04-01",
+        "value": 8
+      },
+      {
+        "date": "2016-05-01",
+        "value": 4
+      },
+      {
+        "date": "2016-06-01",
+        "value": 7
+      },
+      {
+        "date": "2016-07-01",
+        "value": 9
+      },
+      {
+        "date": "2016-08-01",
+        "value": 11
+      },
+      {
+        "date": "2016-09-01",
+        "value": 19
+      },
+      {
+        "date": "2016-10-01",
+        "value": 19
+      },
+      {
+        "date": "2016-11-01",
+        "value": 18
+      },
+      {
+        "date": "2016-12-01",
+        "value": 43
+      },
+      {
+        "date": "2017-01-01",
+        "value": 14
+      },
+      {
+        "date": "2017-02-01",
+        "value": 17
+      },
+      {
+        "date": "2017-03-01",
+        "value": 38
+      },
+      {
+        "date": "2017-04-01",
+        "value": 27
+      },
+      {
+        "date": "2017-05-01",
+        "value": 23
+      },
+      {
+        "date": "2017-06-01",
+        "value": 29
+      },
+      {
+        "date": "2017-07-01",
+        "value": 34
+      },
+      {
+        "date": "2017-08-01",
+        "value": 38
+      },
+      {
+        "date": "2017-09-01",
+        "value": 32
+      },
+      {
+        "date": "2017-10-01",
+        "value": 29
+      },
+      {
+        "date": "2017-11-01",
+        "value": 30
+      },
+      {
+        "date": "2017-12-01",
+        "value": 38
+      },
+      {
+        "date": "2018-01-01",
+        "value": 24
+      },
+      {
+        "date": "2018-02-01",
+        "value": 23
+      },
+      {
+        "date": "2018-03-01",
+        "value": 35
+      },
+      {
+        "date": "2018-04-01",
+        "value": 28
+      },
+      {
+        "date": "2018-05-01",
+        "value": 27
+      },
+      {
+        "date": "2018-06-01",
+        "value": 28
+      },
+      {
+        "date": "2018-07-01",
+        "value": 27
+      },
+      {
+        "date": "2018-08-01",
+        "value": 34
+      },
+      {
+        "date": "2018-09-01",
+        "value": 43
+      },
+      {
+        "date": "2018-10-01",
+        "value": 45
+      },
+      {
+        "date": "2018-11-01",
+        "value": 36
+      },
+      {
+        "date": "2018-12-01",
+        "value": 61
+      },
+      {
+        "date": "2019-01-01",
+        "value": 37
+      },
+      {
+        "date": "2019-02-01",
+        "value": 45
+      },
+      {
+        "date": "2019-03-01",
+        "value": 53
+      },
+      {
+        "date": "2019-04-01",
+        "value": 43
+      },
+      {
+        "date": "2019-05-01",
+        "value": 48
+      },
+      {
+        "date": "2019-06-01",
+        "value": 46
+      },
+      {
+        "date": "2019-07-01",
+        "value": 59
+      },
+      {
+        "date": "2019-08-01",
+        "value": 44
+      },
+      {
+        "date": "2019-09-01",
+        "value": 37
+      },
+      {
+        "date": "2019-10-01",
+        "value": 65
+      },
+      {
+        "date": "2019-11-01",
+        "value": 68
+      },
+      {
+        "date": "2019-12-01",
+        "value": 47
+      },
+      {
+        "date": "2020-01-01",
+        "value": 53
+      },
+      {
+        "date": "2020-02-01",
+        "value": 42
+      },
+      {
+        "date": "2020-03-01",
+        "value": 44
+      },
+      {
+        "date": "2020-04-01",
+        "value": 50
+      },
+      {
+        "date": "2020-05-01",
+        "value": 52
+      },
+      {
+        "date": "2020-06-01",
+        "value": 41
+      },
+      {
+        "date": "2020-07-01",
+        "value": 43
+      },
+      {
+        "date": "2020-08-01",
+        "value": 47
+      },
+      {
+        "date": "2020-09-01",
+        "value": 53
+      },
+      {
+        "date": "2020-10-01",
+        "value": 51
+      },
+      {
+        "date": "2020-11-01",
+        "value": 51
+      },
+      {
+        "date": "2020-12-01",
+        "value": 68
+      },
+      {
+        "date": "2021-01-01",
+        "value": 36
+      },
+      {
+        "date": "2021-02-01",
+        "value": 44
+      },
+      {
+        "date": "2021-03-01",
+        "value": 37
+      },
+      {
+        "date": "2021-04-01",
+        "value": 53
+      },
+      {
+        "date": "2021-05-01",
+        "value": 38
+      },
+      {
+        "date": "2021-06-01",
+        "value": 83
+      },
+      {
+        "date": "2021-07-01",
+        "value": 88
+      },
+      {
+        "date": "2021-08-01",
+        "value": 61
+      }
+    ]
+  },
+  "forecast": {
+    "total": [
+      {
+        "date": "2021-09-01",
+        "point": 211.9,
+        "lower_80": 164.7,
+        "upper_80": 259.1,
+        "lower_95": 139.7,
+        "upper_95": 284.1
+      },
+      {
+        "date": "2021-10-01",
+        "point": 219.2,
+        "lower_80": 152.4,
+        "upper_80": 286.0,
+        "lower_95": 117.1,
+        "upper_95": 321.3
+      },
+      {
+        "date": "2021-11-01",
+        "point": 226.5,
+        "lower_80": 144.7,
+        "upper_80": 308.3,
+        "lower_95": 101.4,
+        "upper_95": 351.6
+      },
+      {
+        "date": "2021-12-01",
+        "point": 233.8,
+        "lower_80": 139.4,
+        "upper_80": 328.3,
+        "lower_95": 89.4,
+        "upper_95": 378.3
+      },
+      {
+        "date": "2022-01-01",
+        "point": 241.1,
+        "lower_80": 135.6,
+        "upper_80": 346.7,
+        "lower_95": 79.7,
+        "upper_95": 402.6
+      },
+      {
+        "date": "2022-02-01",
+        "point": 248.5,
+        "lower_80": 132.8,
+        "upper_80": 364.1,
+        "lower_95": 71.6,
+        "upper_95": 425.4
+      },
+      {
+        "date": "2022-03-01",
+        "point": 255.8,
+        "lower_80": 130.9,
+        "upper_80": 380.7,
+        "lower_95": 64.7,
+        "upper_95": 446.9
+      },
+      {
+        "date": "2022-04-01",
+        "point": 263.1,
+        "lower_80": 129.5,
+        "upper_80": 396.7,
+        "lower_95": 58.8,
+        "upper_95": 467.4
+      },
+      {
+        "date": "2022-05-01",
+        "point": 270.4,
+        "lower_80": 128.8,
+        "upper_80": 412.1,
+        "lower_95": 53.8,
+        "upper_95": 487.1
+      },
+      {
+        "date": "2022-06-01",
+        "point": 277.7,
+        "lower_80": 128.4,
+        "upper_80": 427.1,
+        "lower_95": 49.4,
+        "upper_95": 506.1
+      },
+      {
+        "date": "2022-07-01",
+        "point": 285.1,
+        "lower_80": 128.5,
+        "upper_80": 441.7,
+        "lower_95": 45.6,
+        "upper_95": 524.6
+      },
+      {
+        "date": "2022-08-01",
+        "point": 292.4,
+        "lower_80": 128.8,
+        "upper_80": 456.0,
+        "lower_95": 42.2,
+        "upper_95": 542.5
+      }
+    ],
+    "movie": [
+      {
+        "date": "2021-09-01",
+        "point": 130.0,
+        "lower_80": 94.3,
+        "upper_80": 165.6,
+        "lower_95": 75.4,
+        "upper_95": 184.5
+      },
+      {
+        "date": "2021-10-01",
+        "point": 131.7,
+        "lower_80": 81.3,
+        "upper_80": 182.2,
+        "lower_95": 54.6,
+        "upper_95": 208.9
+      },
+      {
+        "date": "2021-11-01",
+        "point": 133.5,
+        "lower_80": 71.8,
+        "upper_80": 195.3,
+        "lower_95": 39.1,
+        "upper_95": 228.0
+      },
+      {
+        "date": "2021-12-01",
+        "point": 135.3,
+        "lower_80": 64.0,
+        "upper_80": 206.6,
+        "lower_95": 26.2,
+        "upper_95": 244.3
+      },
+      {
+        "date": "2022-01-01",
+        "point": 137.1,
+        "lower_80": 57.3,
+        "upper_80": 216.8,
+        "lower_95": 15.1,
+        "upper_95": 259.0
+      },
+      {
+        "date": "2022-02-01",
+        "point": 138.8,
+        "lower_80": 51.5,
+        "upper_80": 226.2,
+        "lower_95": 5.2,
+        "upper_95": 272.4
+      },
+      {
+        "date": "2022-03-01",
+        "point": 140.6,
+        "lower_80": 46.3,
+        "upper_80": 234.9,
+        "lower_95": 0,
+        "upper_95": 284.9
+      },
+      {
+        "date": "2022-04-01",
+        "point": 142.4,
+        "lower_80": 41.5,
+        "upper_80": 243.2,
+        "lower_95": 0,
+        "upper_95": 296.6
+      },
+      {
+        "date": "2022-05-01",
+        "point": 144.1,
+        "lower_80": 37.2,
+        "upper_80": 251.1,
+        "lower_95": 0,
+        "upper_95": 307.7
+      },
+      {
+        "date": "2022-06-01",
+        "point": 145.9,
+        "lower_80": 33.1,
+        "upper_80": 258.7,
+        "lower_95": 0,
+        "upper_95": 318.3
+      },
+      {
+        "date": "2022-07-01",
+        "point": 147.7,
+        "lower_80": 29.4,
+        "upper_80": 265.9,
+        "lower_95": 0,
+        "upper_95": 328.5
+      },
+      {
+        "date": "2022-08-01",
+        "point": 149.4,
+        "lower_80": 25.9,
+        "upper_80": 273.0,
+        "lower_95": 0,
+        "upper_95": 338.3
+      }
+    ],
+    "tv": [
+      {
+        "date": "2021-09-01",
+        "point": 83.6,
+        "lower_80": 66.6,
+        "upper_80": 100.7,
+        "lower_95": 57.5,
+        "upper_95": 109.7
+      },
+      {
+        "date": "2021-10-01",
+        "point": 90.2,
+        "lower_80": 66.1,
+        "upper_80": 114.4,
+        "lower_95": 53.3,
+        "upper_95": 127.1
+      },
+      {
+        "date": "2021-11-01",
+        "point": 96.8,
+        "lower_80": 67.3,
+        "upper_80": 126.4,
+        "lower_95": 51.6,
+        "upper_95": 142.0
+      },
+      {
+        "date": "2021-12-01",
+        "point": 103.4,
+        "lower_80": 69.3,
+        "upper_80": 137.5,
+        "lower_95": 51.2,
+        "upper_95": 155.6
+      },
+      {
+        "date": "2022-01-01",
+        "point": 110.0,
+        "lower_80": 71.8,
+        "upper_80": 148.2,
+        "lower_95": 51.6,
+        "upper_95": 168.4
+      },
+      {
+        "date": "2022-02-01",
+        "point": 116.6,
+        "lower_80": 74.8,
+        "upper_80": 158.4,
+        "lower_95": 52.7,
+        "upper_95": 180.5
+      },
+      {
+        "date": "2022-03-01",
+        "point": 123.2,
+        "lower_80": 78.1,
+        "upper_80": 168.4,
+        "lower_95": 54.1,
+        "upper_95": 192.3
+      },
+      {
+        "date": "2022-04-01",
+        "point": 129.8,
+        "lower_80": 81.5,
+        "upper_80": 178.1,
+        "lower_95": 56.0,
+        "upper_95": 203.6
+      },
+      {
+        "date": "2022-05-01",
+        "point": 136.4,
+        "lower_80": 85.2,
+        "upper_80": 187.6,
+        "lower_95": 58.1,
+        "upper_95": 214.7
+      },
+      {
+        "date": "2022-06-01",
+        "point": 143.0,
+        "lower_80": 89.0,
+        "upper_80": 197.0,
+        "lower_95": 60.5,
+        "upper_95": 225.5
+      },
+      {
+        "date": "2022-07-01",
+        "point": 149.6,
+        "lower_80": 93.0,
+        "upper_80": 206.2,
+        "lower_95": 63.0,
+        "upper_95": 236.2
+      },
+      {
+        "date": "2022-08-01",
+        "point": 156.2,
+        "lower_80": 97.1,
+        "upper_80": 215.3,
+        "lower_95": 65.8,
+        "upper_95": 246.6
+      }
+    ],
+    "model": "holt_linear",
+    "model_params": {
+      "alpha": 0.5519322083028954,
+      "beta": 0.1812065768395151,
+      "gamma": null,
+      "seasonal": false
+    },
+    "resid_std": 36.84
+  },
+  "model_comparison": {
+    "results": {
+      "naive": {
+        "val_mae": 19.916666666666668,
+        "val_rmse": 23.687197667375795,
+        "val_smape": 13.610390715742607,
+        "test_mae": 56.5,
+        "test_rmse": 62.299010158000634,
+        "test_smape": 31.75049160372896,
+        "selected": false
+      },
+      "seasonal_naive": {
+        "val_mae": 32.416666666666664,
+        "val_rmse": 43.219401507502006,
+        "val_smape": 18.866595778366914,
+        "test_mae": 45.333333333333336,
+        "test_rmse": 55.81815714144159,
+        "test_smape": 26.419433816814585,
+        "selected": false
+      },
+      "moving_avg": {
+        "val_mae": 20.583333333333336,
+        "val_rmse": 24.483743661942384,
+        "val_smape": 13.797309708193009,
+        "test_mae": 44.05555555555555,
+        "test_rmse": 52.575694990211055,
+        "test_smape": 25.59262903490606,
+        "selected": false
+      },
+      "holt_linear": {
+        "val_mae": 18.83534001107038,
+        "val_rmse": 23.38204493762213,
+        "val_smape": 12.841628653975922,
+        "test_mae": 52.56572061838862,
+        "test_rmse": 59.59380508844637,
+        "test_smape": 29.678919291709878,
+        "selected": true
+      },
+      "holt_winters": {
+        "val_mae": 24.386879577218878,
+        "val_rmse": 30.219587624420814,
+        "val_smape": 14.906911334998037,
+        "test_mae": 50.23856984061371,
+        "test_rmse": 58.213864860202094,
+        "test_smape": 28.516335724617313,
+        "selected": false
+      },
+      "ridge_lag": {
+        "val_mae": 32.56689626378657,
+        "val_rmse": 36.132851347033586,
+        "val_smape": 19.877067519550454,
+        "test_mae": 51.37067789463743,
+        "test_rmse": 63.332265067148334,
+        "test_smape": 29.84637635992165,
+        "selected": false
+      },
+      "gbm_lag": {
+        "val_mae": 23.25222194543457,
+        "val_rmse": 25.713419900023666,
+        "val_smape": 15.125991441386615,
+        "test_mae": 59.98988839090682,
+        "test_rmse": 62.2882353544344,
+        "test_smape": 33.900886801948715,
+        "selected": false
+      }
+    },
+    "selected": "holt_linear",
+    "val_window": [
+      "2020-03-01",
+      "2021-02-01"
+    ],
+    "test_window": [
+      "2021-03-01",
+      "2021-08-01"
+    ]
+  },
+  "eda": {
+    "total": {
+      "mean": 124.54411764705883,
+      "std": 57.24689493594258,
+      "min": 13,
+      "max": 257,
+      "min_month": "2016-05-01",
+      "max_month": "2021-07-01",
+      "month_of_year_avg": {
+        "1": 122.2,
+        "2": 92.3,
+        "3": 122.5,
+        "4": 126.0,
+        "5": 104.0,
+        "6": 120.2,
+        "7": 136.5,
+        "8": 125.0,
+        "9": 115.0,
+        "10": 145.6,
+        "11": 138.4,
+        "12": 156.4
+      },
+      "recent_6mo_avg": 179.0,
+      "prior_6mo_avg": 149.83333333333334,
+      "recent_trend_pct": 19.466073414905445,
+      "linear_trend_slope_per_month": 2.2506203000343543,
+      "seasonality_strength_proxy": 0.09345954947796424,
+      "acf_lag1": 0.7858018459715308,
+      "acf_lag12": 0.6147968712356489
+    },
+    "movie": {
+      "mean": 86.86764705882354,
+      "std": 42.098641950572805,
+      "min": 9,
+      "max": 187,
+      "min_month": "2016-02-01",
+      "max_month": "2019-11-01",
+      "month_of_year_avg": {
+        "1": 90.2,
+        "2": 62.8,
+        "3": 87.5,
+        "4": 91.2,
+        "5": 72.0,
+        "6": 81.2,
+        "7": 93.2,
+        "8": 85.8,
+        "9": 78.2,
+        "10": 103.8,
+        "11": 97.8,
+        "12": 105.0
+      },
+      "recent_6mo_avg": 119.0,
+      "prior_6mo_avg": 99.33333333333333,
+      "recent_trend_pct": 19.79865771812081,
+      "linear_trend_slope_per_month": 1.522521662785815,
+      "seasonality_strength_proxy": 0.08775311801883341,
+      "acf_lag1": 0.734463074824934,
+      "acf_lag12": 0.532385182091604
+    },
+    "tv": {
+      "mean": 37.6764705882353,
+      "std": 17.86302875529665,
+      "min": 3,
+      "max": 88,
+      "min_month": "2016-03-01",
+      "max_month": "2021-07-01",
+      "month_of_year_avg": {
+        "1": 32.0,
+        "2": 29.5,
+        "3": 35.0,
+        "4": 34.8,
+        "5": 32.0,
+        "6": 39.0,
+        "7": 43.3,
+        "8": 39.2,
+        "9": 36.8,
+        "10": 41.8,
+        "11": 40.6,
+        "12": 51.4
+      },
+      "recent_6mo_avg": 60.0,
+      "prior_6mo_avg": 50.5,
+      "recent_trend_pct": 18.81188118811881,
+      "linear_trend_slope_per_month": 0.7280986372485397,
+      "seasonality_strength_proxy": 0.11287574499399798,
+      "acf_lag1": 0.7233726329407746,
+      "acf_lag12": 0.5112766000170742
+    }
+  },
+  "insights": [
+    "Release volume over the last 6 months averaged 179 titles/month vs 150/month in the prior 6 months \u2014 up (+19.5%).",
+    "Dec has historically been the highest-volume month (156 avg titles), while Feb is the lowest (92 avg).",
+    "Month-of-year seasonality is weak relative to overall month-to-month variance (proxy ratio 0.09), which is why the validation-selected model favors trend-based smoothing over a strongly seasonal method.",
+    "The long-run linear trend across the modeled window is +2.25 titles/month.",
+    "The selected model projects an average of 219 titles/month over the next 3 months.",
+    "Movies represent about 70% of average monthly adds historically; TV Shows the remaining 30%."
+  ],
+  "genres": [
+    {
+      "genre": "International Movies",
+      "total": 2701,
+      "by_year": {
+        "2016": 82,
+        "2017": 395,
+        "2018": 668,
+        "2019": 610,
+        "2020": 575,
+        "2021": 371
+      }
+    },
+    {
+      "genre": "Dramas",
+      "total": 2358,
+      "by_year": {
+        "2016": 65,
+        "2017": 292,
+        "2018": 531,
+        "2019": 564,
+        "2020": 535,
+        "2021": 371
+      }
+    },
+    {
+      "genre": "Comedies",
+      "total": 1621,
+      "by_year": {
+        "2016": 48,
+        "2017": 177,
+        "2018": 297,
+        "2019": 420,
+        "2020": 416,
+        "2021": 263
+      }
+    },
+    {
+      "genre": "International TV Shows",
+      "total": 1319,
+      "by_year": {
+        "2016": 85,
+        "2017": 205,
+        "2018": 214,
+        "2019": 335,
+        "2020": 277,
+        "2021": 203
+      }
+    },
+    {
+      "genre": "Documentaries",
+      "total": 835,
+      "by_year": {
+        "2016": 68,
+        "2017": 206,
+        "2018": 167,
+        "2019": 188,
+        "2020": 118,
+        "2021": 88
+      }
+    },
+    {
+      "genre": "Action & Adventure",
+      "total": 818,
+      "by_year": {
+        "2016": 18,
+        "2017": 97,
+        "2018": 173,
+        "2019": 202,
+        "2020": 170,
+        "2021": 158
+      }
+    },
+    {
+      "genre": "Independent Movies",
+      "total": 745,
+      "by_year": {
+        "2016": 31,
+        "2017": 116,
+        "2018": 163,
+        "2019": 201,
+        "2020": 148,
+        "2021": 86
+      }
+    },
+    {
+      "genre": "TV Dramas",
+      "total": 734,
+      "by_year": {
+        "2016": 43,
+        "2017": 130,
+        "2018": 109,
+        "2019": 164,
+        "2020": 164,
+        "2021": 124
+      }
+    },
+    {
+      "genre": "Children & Family Movies",
+      "total": 607,
+      "by_year": {
+        "2016": 20,
+        "2017": 78,
+        "2018": 85,
+        "2019": 147,
+        "2020": 170,
+        "2021": 107
+      }
+    },
+    {
+      "genre": "Romantic Movies",
+      "total": 601,
+      "by_year": {
+        "2016": 7,
+        "2017": 63,
+        "2018": 108,
+        "2019": 150,
+        "2020": 173,
+        "2021": 100
+      }
+    }
+  ],
+  "audit": {
+    "raw_rows": 8790,
+    "raw_cols": [
+      "show_id",
+      "type",
+      "title",
+      "director",
+      "country",
+      "date_added",
+      "release_year",
+      "rating",
+      "duration",
+      "listed_in"
+    ],
+    "duplicate_show_id": 0,
+    "duplicate_full_rows": 0,
+    "missing_values": {
+      "show_id": 0,
+      "type": 0,
+      "title": 0,
+      "director": 0,
+      "country": 0,
+      "date_added": 0,
+      "release_year": 0,
+      "rating": 0,
+      "duration": 0,
+      "listed_in": 0
+    },
+    "unparseable_dates": 0,
+    "dropped_unparseable_dates": 0,
+    "date_min": "2008-01-01",
+    "date_max": "2021-09-25",
+    "n_movies": 6126,
+    "n_tvshows": 2664,
+    "date_added_before_release_year_count": 14,
+    "target_definition": "Primary target: total number of titles added to Netflix per calendar month (derived from date_added). Secondary targets: monthly Movie adds and monthly TV Show adds, forecast independently since each has enough monthly history (both series have >60 non-trivial months).",
+    "granularity_decision": "monthly",
+    "full_range_months": 165,
+    "modeled_window_start": "2016-01",
+    "last_month_excluded_as_partial": "2021-09",
+    "n_modeled_months": 68,
+    "zero_count_months_in_window": 0
+  }
+}
